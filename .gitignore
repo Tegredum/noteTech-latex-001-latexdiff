@@ -1,0 +1,16 @@
+# encoding: utf-8
+# author: Tegredum
+
+# 忽略所有文件
+*
+
+# 追踪 .gitignore 文件
+!.gitignore
+
+# 追踪 .tex 文件
+!*.tex
+# 忽略生成的 diff.tex 文件
+diff.tex
+
+# 追踪 Markdown 文件
+!*.md
